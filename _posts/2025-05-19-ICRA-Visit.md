@@ -2,6 +2,8 @@
 title: 'ICRA 2025 Atlanta'
 date: 2025-05-19
 permalink: /posts/2025/01/ICRA/
+categories:
+  - outreach
 tags:
   - ICRA 2025
   - Atlanta, USA

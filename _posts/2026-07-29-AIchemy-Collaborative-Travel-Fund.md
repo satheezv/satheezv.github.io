@@ -2,6 +2,8 @@
 title: 'AIchemy Collaborative Travel Fund Award'
 date: 2026-07-29
 permalink: /posts/2026/07/aichemy-collaborative-travel-fund/
+categories:
+  - funding
 tags:
   - AIchemy
   - Collaborative Travel Fund
